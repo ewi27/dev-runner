@@ -1,0 +1,9 @@
+# Dev Runner
+
+A tiny endless runner in plain HTML, CSS and JavaScript (no libraries). An iOS developer jumps over obstacles like `Xcode Crash` and `Memory Leak`.
+
+- **Controls:** Space / Arrow Up, or tap the screen. Hold to jump higher.
+- **Difficulty:** speed grows over time; pairs of obstacles appear later on.
+- **High score:** saved in `localStorage`.
+
+Run locally by opening `index.html` in a browser. Hosted with GitHub Pages (branch `main`, root folder).

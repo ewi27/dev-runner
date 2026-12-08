@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Dev Runner – prosta gra endless runner dla programistów iOS.">
+  <title>Dev Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Dev Runner</h1>
+      <p class="subtitle">Przeskakuj bugi. Dowieź release.</p>
+    </header>
+
+    <div class="stage" id="stage">
+      <canvas id="game" role="img" aria-label="Gra Dev Runner: programista przeskakuje nad przeszkodami"></canvas>
+    </div>
+
+    <p class="hint">
+      <kbd>Spacja</kbd> / <kbd>↑</kbd> – skok · na telefonie dotknij ekranu ·
+      przytrzymaj dłużej, aby skoczyć wyżej
+    </p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
