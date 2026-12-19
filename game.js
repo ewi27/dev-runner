@@ -483,7 +483,7 @@ function drawPlayer() {
   ctx.fill();
 
   // Hair.
-  ctx.fillStyle = '#1f2937';
+  ctx.fillStyle = '#8b5a2b';
   ctx.beginPath();
   ctx.arc(x + 17, y + 9, 10, Math.PI, Math.PI * 2);
   ctx.fill();
